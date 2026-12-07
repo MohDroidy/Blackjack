@@ -1,0 +1,55 @@
+body {
+  font-family: sans-serif;
+}
+
+.button {
+  display: inline-block;
+  margin: 0 4px;
+  padding: 10px 20px;
+  font-size: 16px;
+}
+
+#Hit {
+  margin-left: 62px;
+}
+
+h1,
+h3,
+h5 {
+  margin-left: 62px;
+}
+
+h1 {
+  color: darkred;
+}
+
+h3 {
+  color: gray;
+}
+
+[id="player cards"],
+[id="dealer cards"] {
+  display: flex;
+  gap: 15px;
+  position: relative;
+}
+
+[id="player cards"] img,
+[id="dealer cards"] img {
+  width: 125px;
+  height: 181px;
+  object-fit: fill;
+}
+
+.player_score_container,
+.dealer_score_container {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 50px;
+}
+
+.player_score_container h5,
+.dealer_score_container h5 {
+  margin: 0;
+}
